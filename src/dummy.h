@@ -5,10 +5,6 @@
 
 #include "xf86Cursor.h"
 
-#ifdef XvExtension
-#include "xf86xv.h"
-#include <X11/extensions/Xv.h>
-#endif
 #include <string.h>
 
 #define DUMMY_MAX_SCREENS 16
@@ -36,7 +32,7 @@ typedef struct _color
     int blue;
 } dummy_colors;
 
-typedef struct dummyRec 
+typedef struct dummyRec
 {
     /* options */
     OptionInfoPtr Options;
@@ -61,5 +57,4 @@ typedef struct dummyRec
 } DUMMYRec, *DUMMYPtr;
 
 /* The privates of the DUMMY driver */
-#define DUMMYPTR(p)	((DUMMYPtr)((p)->driverPrivate))
-
+#define DUMMYPTR(p) ((DUMMYPtr)((p)->driverPrivate))
