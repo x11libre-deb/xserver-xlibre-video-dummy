@@ -2,10 +2,7 @@
 /*
  * Copyright 2002, SuSE Linux AG, Author: Egbert Eich
  */
-
-#ifdef HAVE_CONFIG_H
 #include "config.h"
-#endif
 
 /* All drivers should typically include these */
 #include "xf86.h"
@@ -115,8 +112,6 @@ static const OptionInfoRec DUMMYOptions[] = {
     { OPTION_SW_CURSOR, "SWcursor", OPTV_BOOLEAN, {0}, FALSE },
     { -1,               NULL,       OPTV_NONE,    {0}, FALSE }
 };
-
-#ifdef XFree86LOADER
 
 static MODULESETUPPROTO(dummySetup);
 
@@ -430,8 +425,6 @@ dummySetup(pointer module, pointer opts, int *errmaj, int *errmin)
         return NULL;
     }
 }
-
-#endif /* XFree86LOADER */
 
 static Bool
 DUMMYGetRec(ScrnInfoPtr pScrn)
